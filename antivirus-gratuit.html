@@ -24,6 +24,12 @@ footer{text-align:center;font-size:.8rem;color:#777;padding:20px}
 .src{font-size:.85rem;color:#3C4A43}
 .src a{color:#1F4E3D}
 .tag{display:inline-block;background:#1F4E3D;color:#F6F1E7;font-size:.72rem;letter-spacing:.08em;padding:3px 9px;border-radius:20px;vertical-align:middle}
+.opt{background:#fff;border:1px solid #DCD3C0;border-radius:12px;padding:12px 14px;margin:12px 0}
+.opth{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid #EDE6D6;padding-bottom:8px;margin-bottom:8px}
+.price{font-size:.8rem;font-weight:800;color:#1F4E3D;background:#E8EFE9;border-radius:20px;padding:2px 10px;white-space:nowrap}
+.row{display:flex;flex-direction:column;margin:8px 0}
+.k{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:#5C6B63;font-weight:700}
+.v{font-size:.95rem}
 </style></head><body>
 <header><a href="/budget-malin/">Budget Malin</a></header>
 <main>
@@ -48,12 +54,21 @@ footer{text-align:center;font-size:.8rem;color:#777;padding:20px}
 
 <h2>Trois options gratuites comparées</h2>
 <p>Les éléments ci-dessous reprennent ce que chaque éditeur annonce sur sa propre page pour sa version gratuite, consultée le 12 décembre 2026. Aucun test indépendant n'a été réalisé ici.</p>
-<table>
-<tr><th>Solution</th><th>Prix</th><th>Plateformes annoncées</th><th>Ce que l'éditeur annonce dans le gratuit</th></tr>
-<tr><td><strong>Avast One — Antivirus Gratuit</strong></td><td>Gratuit</td><td>PC, Mac, Android, iPhone/iPad</td><td>Protection en temps réel, défense du web, protection contre les ransomwares, Smart Scan, alertes de menaces</td></tr>
-<tr><td><strong>Avira Free Antivirus</strong></td><td>Gratuit</td><td>Windows</td><td>Protection en temps réel, analyses effectuées côté éditeur (cloud) pour limiter la charge sur l'appareil</td></tr>
-<tr><td><strong>Bitdefender Antivirus Free</strong></td><td>Gratuit</td><td>Windows</td><td>Détecte et neutralise les virus, impact minimal sur les performances, pas de fenêtres publicitaires</td></tr>
-</table>
+<div class="opt">
+<div class="opth"><strong>Avast One — Antivirus Gratuit</strong><span class="price">Gratuit</span></div>
+<div class="row"><span class="k">Plateformes annoncées</span><span class="v">PC, Mac, Android, iPhone/iPad</span></div>
+<div class="row"><span class="k">Ce que l'éditeur annonce</span><span class="v">Protection en temps réel, défense du web, protection contre les ransomwares, Smart Scan, alertes de menaces</span></div>
+</div>
+<div class="opt">
+<div class="opth"><strong>Avira Free Antivirus</strong><span class="price">Gratuit</span></div>
+<div class="row"><span class="k">Plateformes annoncées</span><span class="v">Windows</span></div>
+<div class="row"><span class="k">Ce que l'éditeur annonce</span><span class="v">Protection en temps réel, analyses effectuées côté éditeur (cloud) pour limiter la charge sur l'appareil</span></div>
+</div>
+<div class="opt">
+<div class="opth"><strong>Bitdefender Antivirus Free</strong><span class="price">Gratuit</span></div>
+<div class="row"><span class="k">Plateformes annoncées</span><span class="v">Windows</span></div>
+<div class="row"><span class="k">Ce que l'éditeur annonce</span><span class="v">Détecte et neutralise les virus, impact minimal sur les performances, pas de fenêtres publicitaires</span></div>
+</div>
 
 <div class="card">
 <p><span class="tag">RECOMMANDÉ ICI</span></p>
